@@ -19,7 +19,9 @@ Uses the OpenSSL extension which is built in since PHP 5.3, which makes it the e
 choice if you're using a PHP version lower than 7.2.
 
 To use this driver, require it with composer:
-```composer require phpsess/openssl-encryption```
+```
+composer require phpsess/openssl-encryption
+```
 
 Then create an instance of it, passing the App Key:
 ```
