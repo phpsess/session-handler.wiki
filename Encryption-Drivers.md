@@ -14,7 +14,7 @@ to compute the encryption key based on the App Key and the Session ID.
 
 ## Available drivers
 
-### OpenSSL | [Repo](https://github.com/phpsess/openssl-encryption) | [Packagist](https://packagist.com/packages/phpsess/openssl-encryption)
+### OpenSSL | [Repo](https://github.com/phpsess/openssl-encryption) | [Packagist](https://packagist.org/packages/phpsess/openssl-encryption)
 Uses the OpenSSL extension which is built in since PHP 5.3, which makes it the easiest
 choice if you're using a PHP version lower than 7.2.
 
@@ -30,7 +30,7 @@ $sessionEncryption = new OpenSSLEncryption('your-app-key');
 
 And pass the driver instance to the Session Handler.
 
-### Sodium | [Repo](https://github.com/phpsess/sodium-encryption) | [Packagist](https://packagist.com/packages/phpsess/sodium-encryption)
+### Sodium | [Repo](https://github.com/phpsess/sodium-encryption) | [Packagist](https://packagist.org/packages/phpsess/sodium-encryption)
 Sodium is the new encryption library built in since PHP 7.2 (though you can install it
 separately in lower versions). It provides greater performance and security, so if your
 PHP environment support it, it's the recommended driver.
