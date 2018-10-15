@@ -3,8 +3,11 @@ A Storage Driver is responsible to provide an interface to deal with the storing
 
 ### Store/fetch
 The session data can be stored in a database, file-system, in-memory, etc. The Storage driver
-is responsible for communicating with these storage containers and store/fetch the session
+is responsible for communicating with these storage containers and store/fetch/destroy the session
 data based on the Session Identifier.
+
+### Garbage collection
+This driver is required to provide a function that destroys any session data older than _some time_.
 
 ### Session locking
 The Storage Driver is responsible for providing ways to lock/unlock the session data of a given Session Identifier,
