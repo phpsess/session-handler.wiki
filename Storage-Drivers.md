@@ -28,7 +28,9 @@ composer require phpsess/file-storage
 ```
 
 Then create an instance of it:
-```
+```php
+<?php
+
 use PHPSess\Storage\FileStorage;
 
 $sessionStorage = new FileStorage();
@@ -46,7 +48,9 @@ composer require phpsess/mock-storage
 ```
 
 Then create an instance of it:
-```
+```php
+<?php
+
 use PHPSess\Storage\MockStorage;
 
 $sessionStorage = new MockStorage();

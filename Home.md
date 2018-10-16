@@ -27,30 +27,28 @@ and [Encryption](https://github.com/phpsess/session-handler/wiki/Encryption-Driv
 composer require phpsess/session-handler phpsess/file-storage phpsess/openssl-encryption
 ```
 
-Init the drivers and pass them to the Session Handler:
+```php
+<?php
 
-```
 use PHPSess\SessionHandler;
 use PHPSess\Storage\FileStorage;
 use PHPSess\Encryption\OpenSSlEncryption;
 
+// Initialize the drivers:
 $sessEncryption = new OpenSSLEncryption('a-strong-random-SECRET-app-key');
-
 $sessStorage = new FileStorage();
-```
 
-Create a instance of the Session Handler and register it to the PHP engine:
-```
+// Create a instance of the Session Handler
 $sessionHandler = new SessionHandler($sessEncryption, $sessStorage);
 
+// Register the custom SessionHandler to the PHP engine
 session_set_save_handler($sessionHandler);
-```
 
-After registering you can use the build in `session_` functions `$_SESSION` superglobal as always:
 
-```
+// After that you can use the build in `session_` functions `$_SESSION` superglobal as always:
+
 session_start();
 
-$_SESSION['pass'] = 'mySecretP@ss123';
-echo $_SESSION['pass'];
+$_SESSION['some_user_data'] = 'test/example data';
+echo $_SESSION['some_user_data'];
 ```

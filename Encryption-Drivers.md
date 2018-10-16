@@ -24,7 +24,9 @@ composer require phpsess/openssl-encryption
 ```
 
 Then create an instance of it, passing the App Key:
-```
+```php
+<?php
+
 use PHPSess\Encryption\OpenSSLEncryption;
 
 $sessionEncryption = new OpenSSLEncryption('your-app-key');
@@ -41,7 +43,9 @@ To use this driver, require it with composer:
 ```composer require phpsess/sodium-encryption```
 
 Then create an instance of it, passing the App Key:
-```
+```php
+<?php
+
 use PHPSess\Encryption\SodiumEncryption;
 
 $sessionEncryption = new SodiumEncryption('your-app-key');
