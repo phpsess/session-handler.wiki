@@ -40,7 +40,9 @@ separately in lower versions). It provides greater performance and security, so 
 PHP environment support it, it's the recommended driver.
 
 To use this driver, require it with composer:
-```composer require phpsess/sodium-encryption```
+```
+composer require phpsess/sodium-encryption
+```
 
 Then create an instance of it, passing the App Key:
 ```php
