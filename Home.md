@@ -44,7 +44,6 @@ $sessionHandler = new SessionHandler($sessEncryption, $sessStorage);
 // Register the custom SessionHandler to the PHP engine
 session_set_save_handler($sessionHandler);
 
-
 // After that you can use the build in `session_` functions `$_SESSION` superglobal as always:
 
 session_start();
